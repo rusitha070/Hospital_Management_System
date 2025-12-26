@@ -32,7 +32,7 @@ public class MainFrame extends JFrame {
         JLabel logoLabel = new JLabel(ImageUtil.loadScaledImage("logo.png", 150, 60));
         logoLabel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
 
-        JLabel titleLabel = new JLabel("NHS Referral Management System", JLabel.CENTER);
+        JLabel titleLabel = new JLabel("NHS Hospital Management System", JLabel.CENTER);
         titleLabel.setFont(new Font("Arial", Font.BOLD, 28));
         titleLabel.setForeground(Color.WHITE);
 
